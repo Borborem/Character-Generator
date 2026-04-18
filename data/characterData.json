@@ -1,0 +1,486 @@
+{
+  "meta": {
+    "version": "1.0",
+    "language": "pt-BR"
+  },
+
+  "categories": {
+    "appearance_details": {
+    "height": [
+        { "label": "baixo" },
+        { "label": "de altura mediana" },
+        { "label": "alto" },
+        { "label": "muito alto" },
+        { "label": "tamanho incomum" },
+        { "label": "estatura imponente" },
+        { "label": "estatura pequena" },
+        { "label": "tamanho minúsculo" } 
+    ],
+    "build": [
+        { "label": "magro" },
+        { "label": "atlético" },
+        { "label": "robusto" },
+        { "label": "frágil" },
+        { "label": "corpo musculoso" },
+        { "label": "corpo esguio" },
+        { "label": "corpo curvilíneo" },
+        { "label": "corpo desproporcional" }
+    ],
+    "hair": [
+        { "label": "cabelos longos e lisos" },
+        { "label": "cabelos curtos e desgrenhados" },
+        { "label": "cabelos raspados" },
+        { "label": "cabelos brancos incomuns" },
+        { "label": "cabelos coloridos de forma vibrante" },
+        { "label": "cabelos com mechas brilhantes" },
+        { "label": "cabelos com textura incomum" },
+        { "label": "cabelos que parecem vivos" }
+    ],
+    "eyes": [
+        { "label": "olhos escuros e intensos" },
+        { "label": "olhos claros e brilhantes" },
+        { "label": "olhos dourados" },
+        { "label": "olhos com brilho sobrenatural" },
+        { "label": "olhos que mudam de cor" },
+        { "label": "olhos com pupilas incomuns" },
+        { "label": "olhos que parecem ver além do normal" },
+        { "label": "olhos que refletem emoções intensas" }
+    ],
+    "face": [
+        { "label": "rosto marcado pelo tempo" },
+        { "label": "traços delicados" },
+        { "label": "expressão severa" },
+        { "label": "olhar constantemente desconfiado" },
+        { "label": "rosto coberto por cicatrizes" },
+        { "label": "rosto com tatuagens faciais" },
+        { "label": "rosto que parece esculpido" },
+        { "label": "rosto que transmite uma aura de mistério" }
+    ],
+    "clothing": [
+        { "label": "armadura pesada e desgastada" },
+        { "label": "mantos elegantes" },
+        { "label": "roupas simples de viajante" },
+        { "label": "trajes sombrios e discretos" },
+        { "label": "roupas com símbolos místicos" },
+        { "label": "trajes que parecem ter sido feitos à mão" },
+        { "label": "roupas que parecem ter uma história por trás" },
+        { "label": "roupas que parecem ter sido roubadas de um nobre" }
+    ],
+    "marks": [
+        { "label": "cicatrizes visíveis pelo corpo" },
+        { "label": "tatuagens místicas" },
+        { "label": "uma marca arcana brilhante" },
+        { "label": "nenhuma marca visível" },
+        { "label": "cicatrizes que contam uma história de batalhas passadas" },
+        { "label": "tatuagens que representam conquistas ou eventos importantes" },
+        { "label": "uma marca que parece pulsar com energia mágica" },
+        { "label": "marcas que parecem ter um significado oculto" }
+    ],
+    "aura": [
+        { "label": "uma presença intimidadora" },
+        { "label": "uma aura tranquila" },
+        { "label": "energia instável ao redor" },
+        { "label": "um ar misterioso" },
+        { "label": "uma aura que parece atrair a atenção" },
+        { "label": "uma presença que inspira confiança" },
+        { "label": "uma energia que parece emanar poder" },
+        { "label": "uma aura que parece esconder segredos" }
+    ]
+    },
+
+    "archetype": [
+      { "id": "heroi_relutante", "label": "Herói relutante", "weight": 3 },
+      { "id": "vingador", "label": "Vingador obsessivo", "weight": 2 },
+      { "id": "explorador", "label": "Explorador incansável", "weight": 3 },
+      { "id": "forasteiro", "label": "Forasteiro misterioso", "weight": 3 },
+      { "id": "maldito", "label": "Portador de uma maldição", "weight": 2 },
+      { "id": "sobrevivente", "label": "Sobrevivente de um desastre", "weight": 2 },
+      { "id": "nobre_caido", "label": "Nobre caído em desgraça", "weight": 2 },
+      { "id": "exilado", "label": "Exilado de sua terra natal", "weight": 2 },
+      { "id": "buscador_de_conhecimento", "label": "Buscador de conhecimento proibido", "weight": 3 },
+      { "id": "guardiao_de_segredos", "label": "Guardião de segredos antigos", "weight": 2 },
+      { "id": "mercenario", "label": "Mercenário em busca de redenção", "weight": 3 },
+      { "id": "rebelde", "label": "Rebelde contra um regime opressor", "weight": 2 },
+      { "id": "aventureiro", "label": "Aventureiro em busca de glória", "weight": 3 },
+      { "id": "protetor", "label": "Protetor de um povo ou lugar sagrado", "weight": 2 },
+      { "id": "assassino", "label": "Assassino com um código de honra", "weight": 3 },
+      { "id": "mago_renegado", "label": "Mago renegado em busca de poder", "weight": 2 },
+      { "id": "curandeiro", "label": "Curandeiro com um passado sombrio", "weight": 2 },
+      { "id": "caçador_de_monstros", "label": "Caçador de monstros em busca de vingança", "weight": 3 },
+      { "id": "ladrão_redimido", "label": "Ladrão redimido em busca de um novo propósito", "weight": 2 }
+    ],
+
+    "class": [
+      { "id": "guerreiro", "label": "Guerreiro", "weight": 4 },
+      { "id": "ladino", "label": "Ladino", "weight": 3 },
+      { "id": "mago", "label": "Mago", "weight": 3 },
+      { "id": "clerigo", "label": "Clérigo", "weight": 2 },
+      { "id": "bardo", "label": "Bardo", "weight": 2 },
+      { "id": "druida", "label": "Druida", "weight": 2 },
+      { "id": "paladino", "label": "Paladino", "weight": 2 },
+      { "id": "ranger", "label": "Ranger", "weight": 3 },
+      { "id": "monge", "label": "Monge", "weight": 2 },
+      { "id": "feiticeiro", "label": "Feiticeiro", "weight": 2 },
+      { "id": "bruxo", "label": "Bruxo", "weight": 2 }
+    ],
+
+    "race": [
+      { "id": "humano", "label": "Humano", "weight": 5 },
+      { "id": "elfo", "label": "Elfo", "weight": 3 },
+      { "id": "anao", "label": "Anão", "weight": 2 },
+      { "id": "tiefling", "label": "Tiefling", "weight": 1 },
+      { "id": "constructo", "label": "Constructo", "weight": 1 },
+      { "id": "meio_elfo", "label": "Meio-elfo", "weight": 2 },
+      { "id": "meio_orc", "label": "Meio-orc", "weight": 2 },
+      { "id": "gnomo", "label": "Gnomo", "weight": 2 },
+      { "id": "halfling", "label": "Halfling", "weight": 2 },
+      { "id": "draconato", "label": "Draconato", "weight": 1 },
+      { "id": "fada", "label": "Fada", "weight": 1 },
+      { "id": "sereia", "label": "Sereia", "weight": 1 },
+      { "id": "vampiro", "label": "Vampiro", "weight": 1 },
+      { "id": "lobisomem", "label": "Lobisomem", "weight": 1 }
+    ],
+
+    "subclass": [
+      {
+        "id": "cavaleiro",
+        "label": "Cavaleiro",
+        "class": ["guerreiro"],
+        "weight": 3
+      },
+      {
+        "id": "berserker",
+        "label": "Berserker",
+        "class": ["guerreiro"],
+        "weight": 2
+      },
+      {
+        "id": "assassino",
+        "label": "Assassino",
+        "class": ["ladino"],
+        "weight": 3
+      },
+      {
+        "id": "espio",
+        "label": "Espião",
+        "class": ["ladino"],
+        "weight": 2
+      },
+      {
+        "id": "elementalista",
+        "label": "Elementalista",
+        "class": ["mago"],
+        "weight": 3
+      },
+      {
+        "id": "necromante",
+        "label": "Necromante",
+        "class": ["mago"],
+        "weight": 2
+      },
+      {
+        "id": "sacerdote_da_luz",
+        "label": "Sacerdote da Luz",
+        "class": ["clerigo"],
+        "weight": 3
+      },
+      {
+        "id": "sacerdote_das_trevas",
+        "label": "Sacerdote das Trevas",
+        "class": ["clerigo"],
+        "weight": 2
+      },
+      {
+        "id": "bardo_cantor_de_batalha",
+        "label": "Bardo Cantor de Batalha",
+        "class": ["bardo"],
+        "weight": 3
+      },
+      {
+        "id": "bardo_mentiroso",
+        "label": "Bardo Mentiroso",
+        "class": ["bardo"],
+        "weight": 2
+      },
+      {
+        "id": "druida_circulo_da_terra",
+        "label": "Druida do Círculo da Terra",
+        "class": ["druida"],
+        "weight": 3
+      },
+      {
+        "id": "druida_circulo_da_lua",
+        "label": "Druida do Círculo da Lua",
+        "class": ["druida"],
+        "weight": 2
+      },
+      {
+        "id": "paladino_da_justica",
+        "label": "Paladino da Justiça",
+        "class": ["paladino"],
+        "weight": 3
+      },
+      {
+        "id": "paladino_da_vinganca",
+        "label": "Paladino da Vingança",
+        "class": ["paladino"],
+        "weight": 2
+      },
+      {
+        "id": "ranger_mestre_dos_animais",
+        "label": "Ranger Mestre dos Animais",
+        "class": ["ranger"],
+        "weight": 3
+      },
+      {
+        "id": "ranger_atirador",
+        "label": "Ranger Atirador",
+        "class": ["ranger"],
+        "weight": 2
+      },
+      {
+        "id": "monge_mestre_das_armas",
+        "label": "Monge Mestre das Armas",
+        "class": ["monge"],
+        "weight": 3
+      },
+      {
+        "id": "monge_mestre_das_sombras",
+        "label": "Monge Mestre das Sombras",
+        "class": ["monge"],
+        "weight": 2
+      },
+      {
+        "id": "feiticeiro_sangue_real",
+        "label": "Feiticeiro de Sangue Real",
+        "class": ["feiticeiro"],
+        "weight": 3
+      },
+      {
+        "id": "feiticeiro_sangue_faerico",
+        "label": "Feiticeiro de Sangue Faérico",
+        "class": ["feiticeiro"],
+        "weight": 2
+      }
+    ],
+
+    "personality": [
+      { "id": "corajoso", "label": "Corajoso" },
+      { "id": "impulsivo", "label": "Impulsivo" },
+      { "id": "cínico", "label": "Cínico" },
+      { "id": "leal", "label": "Leal" },
+      { "id": "arrogante", "label": "Arrogante" },
+      { "id": "curioso", "label": "Curioso" },
+      { "id": "melancólico", "label": "Melancólico" },
+      { "id": "otimista", "label": "Otimista" },
+      { "id": "pessimista", "label": "Pessimista" },
+      { "id": "teimoso", "label": "Teimoso" },
+      { "id": "generoso", "label": "Generoso" },
+      { "id": "egoísta", "label": "Egoísta" },
+      { "id": "honesto", "label": "Honesto" },
+      { "id": "mentiroso", "label": "Mentiroso" },
+      { "id": "sério", "label": "Sério" },
+      { "id": "engraçado", "label": "Engraçado" },
+      { "id": "calmo", "label": "Calmo" },
+      { "id": "nervoso", "label": "Nervoso" },
+      { "id": "confiante", "label": "Confiante" },
+      { "id": "inseguro", "label": "Inseguro" },
+      { "id": "ambicioso", "label": "Ambicioso" },
+      { "id": "despreocupado", "label": "Despreocupado" },
+      { "id": "resiliente", "label": "Resiliente" },
+      { "id": "vulnerável", "label": "Vulnerável" },
+      { "id": "compassivo", "label": "Compassivo" },
+      { "id": "implacável", "label": "Implacável" },
+      { "id": "otimista", "label": "Otimista" },
+      { "id": "pessimista", "label": "Pessimista" },
+      { "id": "teimoso", "label": "Teimoso" },
+      { "id": "generoso", "label": "Generoso" },
+      { "id": "egoísta", "label": "Egoísta" },
+      { "id": "honesto", "label": "Honesto" },
+      { "id": "mentiroso", "label": "Mentiroso" },
+      { "id": "sério", "label": "Sério" },
+      { "id": "engraçado", "label": "Engraçado" },
+      { "id": "calmo", "label": "Calmo" },
+      { "id": "nervoso", "label": "Nervoso" },
+      { "id": "confiante", "label": "Confiante" },
+      { "id": "inseguro", "label": "Inseguro" },
+      { "id": "ambicioso", "label": "Ambicioso" },
+      { "id": "despreocupado", "label": "Despreocupado" },
+      { "id": "resiliente", "label": "Resiliente" },
+      { "id": "vulnerável", "label": "Vulnerável" }
+    ],
+
+    "virtues": [
+      { "id": "honra", "label": "Honra" },
+      { "id": "justica", "label": "Justiça" },
+      { "id": "coragem", "label": "Coragem" },
+      { "id": "compaixao", "label": "Compaixão" },
+      { "id": "sabedoria", "label": "Sabedoria" },
+      { "id": "lealdade", "label": "Lealdade" },
+      { "id": "generosidade", "label": "Generosidade" },
+      { "id": "respeito", "label": "Respeito" },
+      { "id": "perseverança", "label": "Perseverança" },
+      { "id": "humildade", "label": "Humildade" },
+      { "id": "integridade", "label": "Integridade" },
+      { "id": "coragem", "label": "Coragem para enfrentar o desconhecido" },
+      { "id": "compaixao", "label": "Compaixão por aqueles que sofrem" },
+      { "id": "sabedoria", "label": "Sabedoria para tomar decisões difíceis" },
+      { "id": "lealdade", "label": "Lealdade a amigos e aliados" },
+      { "id": "generosidade", "label": "Generosidade em compartilhar recursos com os necessitados" },
+      { "id": "respeito", "label": "Respeito por todas as formas de vida" },
+      { "id": "perseverança", "label": "Perseverança diante de desafios aparentemente insuperáveis" },
+      { "id": "humildade", "label": "Humildade para reconhecer suas próprias falhas e limitações" },
+      { "id": "integridade", "label": "Integridade em manter seus princípios mesmo quando é difícil" }
+    ],
+
+    "flaws": [
+      { "id": "ganancia", "label": "Ganância" },
+      { "id": "vinganca", "label": "Vingança" },
+      { "id": "orgulho", "label": "Orgulho" },
+      { "id": "medo", "label": "Medo" },
+      { "id": "raiva", "label": "Raiva" },
+      { "id": "inveja", "label": "Inveja" },
+      { "id": "preguica", "label": "Preguiça" },
+      { "id": "intolerancia", "label": "Intolerância" },
+      { "id": "teimosia", "label": "Teimosia" }
+    ],
+
+    "background": [
+      { "id": "orfao", "label": "Órfão de guerra" },
+      { "id": "ex_soldado", "label": "Ex-soldado" },
+      { "id": "nobre_caido", "label": "Nobre caído" },
+      { "id": "mercenario", "label": "Mercenário" },
+      { "id": "ladrão", "label": "Ladrão" },
+      { "id": "mago_aprendiz", "label": "Mago aprendiz" },
+      { "id": "curandeiro", "label": "Curandeiro de vilarejo" },
+      { "id": "explorador", "label": "Explorador de terras selvagens" },
+      { "id": "artesao", "label": "Artesão talentoso" },
+      { "id": "sacerdote", "label": "Sacerdote de um culto obscuro" },
+      { "id": "pirata", "label": "Pirata dos mares distantes" },
+      { "id": "caçador_de_recompensas", "label": "Caçador de recompensas implacável" },
+      { "id": "sobrevivente_de_desastre", "label": "Sobrevivente de um desastre catastrófico" },
+      { "id": "exilado", "label": "Exilado de sua terra natal por um crime que não cometeu" },
+      { "id": "buscador_de_conhecimento", "label": "Buscador de conhecimento proibido em bibliotecas antigas" },
+      { "id": "guardiao_de_segredos", "label": "Guardião de segredos antigos em uma ordem secreta" },
+      { "id": "rebelde", "label": "Rebelde contra um regime opressor em uma cidade sitiada" },
+      { "id": "aventureiro", "label": "Aventureiro em busca de glória e riquezas em masmorras perigosas" },
+      { "id": "protetor", "label": "Protetor de um povo ou lugar sagrado ameaçado por forças malignas" },
+      { "id": "assassino", "label": "Assassino com um código de honra que o impede de matar inocentes" },
+      { "id": "mago_renegado", "label": "Mago renegado em busca de poder para se vingar daqueles que o traíram" },
+      { "id": "curandeiro", "label": "Curandeiro com um passado sombrio que busca redenção ajudando os outros" },
+      { "id": "caçador_de_monstros", "label": "Caçador de monstros em busca de vingança contra a criatura que destruiu sua família" },
+      { "id": "ladrão_redimido", "label": "Ladrão redimido em busca de um novo propósito após ser traído por seus antigos companheiros" }
+    ],
+
+    "motivation": [
+      { "id": "vinganca", "label": "Buscar vingança" },
+      { "id": "redencao", "label": "Redenção pessoal" },
+      { "id": "gloria", "label": "Glória e fama" },
+      { "id": "conhecimento", "label": "Busca por conhecimento" },
+      { "id": "protecao", "label": "Proteção de entes queridos" },
+      { "id": "poder", "label": "Busca por poder" },
+      { "id": "justica", "label": "Lutar por justiça" },
+      { "id": "aventura", "label": "Busca por aventura e emoção" },
+      { "id": "sobrevivencia", "label": "Lutar pela sobrevivência em um mundo perigoso" },
+      { "id": "lealdade", "label": "Lealdade a um grupo ou causa" },
+      { "id": "curiosidade", "label": "Curiosidade insaciável sobre o mundo" },
+      { "id": "amor", "label": "Buscar o amor verdadeiro" },
+      { "id": "liberdade", "label": "Lutar pela liberdade e independência" },
+      { "id": "vinganca", "label": "Buscar vingança contra aqueles que o traíram" },
+      { "id": "redencao", "label": "Redenção pessoal após um passado sombrio" },
+      { "id": "gloria", "label": "Glória e fama como herói lendário" },
+      { "id": "conhecimento", "label": "Busca por conhecimento proibido em bibliotecas antigas" },
+      { "id": "protecao", "label": "Proteção de entes queridos contra ameaças sobrenaturais" },
+      { "id": "poder", "label": "Busca por poder para se vingar daqueles que o traíram" },
+      { "id": "justica", "label": "Lutar por justiça em um mundo corrompido" },
+      { "id": "aventura", "label": "Busca por aventura e emoção em masmorras perigosas" },
+      { "id": "sobrevivencia", "label": "Lutar pela sobrevivência em um mundo cheio de monstros e perigos" },
+      { "id": "lealdade", "label": "Lealdade a um grupo ou causa que o ajudou a encontrar um novo propósito" },
+      { "id": "curiosidade", "label": "Curiosidade insaciável sobre o mundo e seus segredos ocultos" },
+      { "id": "amor", "label": "Buscar o amor verdadeiro em meio a um mundo caótico" },
+      { "id": "liberdade", "label": "Lutar pela liberdade e independência em uma sociedade opressora" }
+    ],
+
+    "weapon": [
+      { "id": "espada", "label": "Espada longa" },
+      { "id": "adaga", "label": "Adaga" },
+      { "id": "cajado", "label": "Cajado" },
+      { "id": "arco", "label": "Arco e flechas" },
+      { "id": "machado", "label": "Machado de batalha" },
+      { "id": "lança", "label": "Lança" },
+      { "id": "martelo", "label": "Martelo de guerra" },
+      { "id": "chicote", "label": "Chicote" },
+      { "id": "besta", "label": "Besta" },
+      { "id": "faca de arremesso", "label": "Faca de arremesso" },
+      { "id": "corrente", "label": "Corrente com peso na ponta" },
+      { "id": "vara de combate", "label": "Vara de combate" },
+      { "id": "garras", "label": "Garras afiadas" },
+      { "id": "lança de energia", "label": "Lança de energia mágica" },
+      { "id": "arma improvisada", "label": "Arma improvisada (como um pedaço de madeira ou uma pedra)" }
+    ],
+
+    "equipment": [
+      { "id": "amuleto", "label": "Amuleto mágico" },
+      { "id": "grimorio", "label": "Grimório antigo" },
+      { "id": "reliquia", "label": "Relíquia sagrada" },
+      { "id": "poção", "label": "Poção misteriosa" },
+      { "id": "mapa", "label": "Mapa de um tesouro perdido" },
+      { "id": "chave", "label": "Chave para um portal mágico" },
+      { "id": "artefato", "label": "Artefato de poder desconhecido" },
+      { "id": "amuleto_protetor", "label": "Amuleto protetor contra magia negra" },
+      { "id": "grimorio_de_feitiços", "label": "Grimório de feitiços raros e poderosos" },
+      { "id": "reliquia_sagrada", "label": "Relíquia sagrada que concede bênçãos divinas" },
+      { "id": "poção_de_cura", "label": "Poção de cura que pode salvar vidas" },
+      { "id": "mapa_de_masmorra", "label": "Mapa de uma masmorra cheia de perigos e tesouros" },
+      { "id": "chave_para_portal", "label": "Chave para um portal mágico que leva a um reino desconhecido" },
+      { "id": "artefato_de_poder", "label": "Artefato de poder desconhecido que pode mudar o destino do mundo" }
+    ],
+
+    "alignment": [
+      { "id": "lb", "label": "Leal e Bom" },
+      { "id": "n", "label": "Neutro" },
+      { "id": "cm", "label": "Caótico e Mau" }
+    ],
+
+    "appearance": [
+      { "id": "cicatrizes", "label": "Coberto de cicatrizes" },
+      { "id": "capuz", "label": "Sempre usa capuz" },
+      { "id": "olhos_brilhantes", "label": "Olhos brilhantes" },
+      { "id": "roupas_sujas", "label": "Roupas sujas e rasgadas" },
+      { "id": "sorriso_misterioso", "label": "Sorriso misterioso" },
+      { "id": "postura_imponente", "label": "Postura imponente" },
+      { "id": "andar_silencioso", "label": "Anda silenciosamente" },
+      { "id": "voz_suave", "label": "Voz suave e hipnotizante" },
+      { "id": "olhar_intenso", "label": "Olhar intenso que parece penetrar a alma" },
+      { "id": "cabelos_desgrenhados", "label": "Cabelos desgrenhados e sujos" },
+      { "id": "roupas_gastadas", "label": "Roupas gastas e puídas" },
+      { "id": "sorriso_enganoso", "label": "Sorriso enganoso que esconde intenções sombrias" },
+      { "id": "postura_relaxada", "label": "Postura relaxada que transmite confiança" },
+      { "id": "andar_firme", "label": "Anda firmemente, como se estivesse sempre pronto para lutar" },
+      { "id": "voz_rouca", "label": "Voz rouca e ameaçadora" },
+      { "id": "olhar_furioso", "label": "Olhar furioso que intimida os outros" }
+    ],
+
+    "twist": [
+      { "id": "dupla_identidade", "label": "Possui dupla identidade" },
+      { "id": "amaldiçoado", "label": "Está amaldiçoado" },
+      { "id": "memoria_alterada", "label": "Memória foi alterada" },
+      { "id": "alianca_inesperada", "label": "Tem uma aliança inesperada" },
+      { "id": "segredo_sombrio", "label": "Esconde um segredo sombrio" },
+      { "id": "passado_misterioso", "label": "Tem um passado misterioso que ninguém conhece" },
+      { "id": "objetivo_oculto", "label": "Tem um objetivo oculto que pode ser revelado a qualquer momento" },
+      { "id": "poder_incontrolavel", "label": "Possui um poder incontrolável que pode se manifestar em momentos de estresse" },
+      { "id": "relacao_com_inimigo", "label": "Tem uma relação complicada com um inimigo" },
+      { "id": "vinculo_com_aliado", "label": "Tem um vínculo inesperado com um aliado" },
+      { "id": "passado_tragico", "label": "Carrega um passado trágico que o motiva a agir" },
+      { "id": "segredo_familiar", "label": "Esconde um segredo familiar que pode afetar sua jornada" },
+      { "id": "conexao_com_forca_maior", "label": "Tem uma conexão misteriosa com uma força maior ou entidade sobrenatural" },
+      { "id": "identidade_falsa", "label": "Está vivendo sob uma identidade falsa para escapar de seu passado" },
+      { "id": "pacto_sombrio", "label": "Fez um pacto sombrio que o obriga a cumprir certas condições" },
+      { "id": "traicao_inesperada", "label": "Pode trair seus aliados em um momento crítico" },
+      { "id": "redencao_possivel", "label": "Tem a possibilidade de redenção, mas isso exigirá sacrifícios" },
+      { "id": "poder_oculto", "label": "Possui um poder oculto que pode ser revelado em um momento crucial" },
+      { "id": "relacao_com_vilao", "label": "Tem uma relação complicada com um vilão que pode ser explorada" }
+    ]
+  }
+}
